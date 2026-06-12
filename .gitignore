@@ -1,3 +1,6 @@
+#mcp config 파일
+.mcp.json
+
 # Logs
 logs
 *.log
